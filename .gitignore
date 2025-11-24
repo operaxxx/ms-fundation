@@ -1,0 +1,40 @@
+# Maven / Gradle
+/target/
+/build/
+
+# IDEA files
+*.iml
+.idea/
+*.iws
+
+# Eclipse files
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+
+# Spring Boot
+*.jar
+*.war
+
+# Local configuration files
+*.properties
+*.yml
+
+# Temporary files
+*.tmp
+*.swp
+
+# Others
+*.class
+
+# target
+**/target
